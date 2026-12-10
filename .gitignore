@@ -19,6 +19,7 @@ __pycache__/
 *.xml
 *.json
 *.csv
+.idea
 !/docs/qc5.csv
 !/docs/qc5-frames.csv
 !/templates/audit_log_r1.csv
