@@ -1,0 +1,115 @@
+{
+  "snapshot_da_chay": [
+    "r2_L1_K1.csv",
+    "r2_L1_T.csv",
+    "r2_L2_K1.csv",
+    "r2_L2_T.csv",
+    "r2_L3_K1.csv",
+    "r2_L3_T.csv",
+    "r2_L4_K1.csv",
+    "r2_L4_T.csv",
+    "r2_L5_K1.csv",
+    "r2_L5_T.csv"
+  ],
+  "audit_so_duoc": 18,
+  "audit_ngoai_mau": {
+    "E5": 1
+  },
+  "co": 71,
+  "khop": 18,
+  "recall": 1.0,
+  "precision_toi_thieu": 0.254,
+  "theo_ma_loi": {
+    "E1": {
+      "audit": 1,
+      "co": 9,
+      "khop": 1,
+      "recall": 1.0,
+      "precision_toi_thieu": 0.111
+    },
+    "E2": {
+      "audit": 5,
+      "co": 9,
+      "khop": 5,
+      "recall": 1.0,
+      "precision_toi_thieu": 0.556
+    },
+    "E3": {
+      "audit": 4,
+      "co": 5,
+      "khop": 4,
+      "recall": 1.0,
+      "precision_toi_thieu": 0.8
+    },
+    "E4": {
+      "audit": 1,
+      "co": 25,
+      "khop": 1,
+      "recall": 1.0,
+      "precision_toi_thieu": 0.04
+    },
+    "E6": {
+      "audit": 1,
+      "co": 11,
+      "khop": 1,
+      "recall": 1.0,
+      "precision_toi_thieu": 0.091
+    },
+    "E7": {
+      "audit": 0,
+      "co": 4,
+      "khop": 0,
+      "recall": null,
+      "precision_toi_thieu": 0.0
+    },
+    "E8": {
+      "audit": 6,
+      "co": 8,
+      "khop": 6,
+      "recall": 1.0,
+      "precision_toi_thieu": 0.75
+    }
+  },
+  "theo_luat": {
+    "R_CENTER_OVERFLOW": {
+      "co": 4,
+      "khop": 0,
+      "precision_toi_thieu": 0.0
+    },
+    "R_DAY": {
+      "co": 9,
+      "khop": 5,
+      "precision_toi_thieu": 0.556
+    },
+    "R_HEADING_FLOW": {
+      "co": 9,
+      "khop": 1,
+      "precision_toi_thieu": 0.111
+    },
+    "R_OCCLUDED_RAY": {
+      "co": 8,
+      "khop": 6,
+      "precision_toi_thieu": 0.75
+    },
+    "R_PTS": {
+      "co": 2,
+      "khop": 0,
+      "precision_toi_thieu": 0.0
+    },
+    "R_SIZE": {
+      "co": 5,
+      "khop": 4,
+      "precision_toi_thieu": 0.8
+    },
+    "R_VAN_HEIGHT": {
+      "co": 25,
+      "khop": 1,
+      "precision_toi_thieu": 0.04
+    },
+    "R_WALL_HEDGE": {
+      "co": 9,
+      "khop": 1,
+      "precision_toi_thieu": 0.111
+    }
+  }
+}
