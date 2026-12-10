@@ -1,0 +1,6 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s03f03,FS-01,khong_phat_hien,,,,,R-N11-02,"Quet du 6 camera (cam01,05-09) + BEV trong 50m; xe MPV lan phai #9101 da co hop",TV4,,Khong phat hien E5
+L2,s03f11,FS-02,khong_phat_hien,,,,,R-N11-02,"Frame it hop nhat L2 (11 hop v1); quet cam01/06/07/08/09 + BEV du xe con, van va xe dap #5798",TV4,,Khong phat hien E5
+L3,s03f16,FS-03,khong_phat_hien,,,,,R-N11-02,Frame kho co xe tai thung ho #2479 va van #2480; quet 6 camera khong con vat bo sot trong 50m,TV4,,Khong phat hien E5
+L4,s03f21,FS-04,khong_phat_hien,,,,,R-N11-02,Frame nga tu kho; nguoi di bo vach ke #9402 va #8645 cung toan bo xe giao cat da co hop,TV4,,Khong phat hien E5
+L5,s03f29,FS-05,khong_phat_hien,,,,,R-N11-02,Frame thua nhat L5 (4 hop v1); xe buyt 12m #9503 tai tram BRT va xe lan truoc/nguoc chieu da du hop,TV4,,Khong phat hien E5
