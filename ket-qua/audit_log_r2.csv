@@ -1,0 +1,20 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s03f02,4634,Car,TV1,TV3,2,E8,nhe,co,T,"Vat bi che khuat goc >= 50% boi xe phia truoc, bat occluded=1 theo [R-N11-01]",co
+2,L1,s03f04,4663,Cyclist,TV1,TV3,2,E2,chinh,co,T,"Day hop lech mat duong +0.38 m (g=-1.74 m), ha ca hop ve |dz| <= 0.10 m",co
+2,L2,s03f08,5754,Cyclist,TV2,TV4,2,E2,chinh,co,T,"Day hop lech mat duong +0.31 m (g=-1.91 m), ha ca hop ve |dz| <= 0.10 m",co
+2,L2,s03f10,5777,Car,TV2,TV4,2,E3,chinh,co,T,Siet kich thuoc <= 30 m theo DX-04 (+-5%): l:3.60->3.65,co
+2,L2,s03f11,5796,Car,TV2,TV4,2,E8,nhe,co,T,"Vat bi che khuat goc >= 50% boi xe phia truoc, bat occluded=1 theo [R-N11-01]",co
+2,L2,s03f11,5789,Car,TV2,TV3,3,E3,chinh,co,T,"K1 bo lot ca siet kich thuoc <= 30 m theo DX-04: l:3.56->3.65, w:1.61->1.66",co
+2,L2,s03f11,5799,Car,TV2,TV3,3,E8,nhe,co,T,"K1 bo lot trang thai bi che khuat goc >= 50%, bat occluded=1",co
+2,L3,s03f14,2444,Car,TV3,TV5,2,E3,chinh,co,T,Siet kich thuoc <= 30 m theo DX-04 (+-5%): w:1.61->1.66,co
+2,L3,s03f15,2471,Cyclist,TV3,TV5,2,E2,chinh,co,T,"Day hop lech mat duong +0.33 m (g=-1.58 m), ha ca hop ve |dz| <= 0.10 m",co
+2,L3,s03f15,2471,Cyclist,TV3,TV5,2,E8,nhe,co,T,"Vat bi che khuat goc >= 50% boi xe phia truoc, bat occluded=1 theo [R-N11-01]",co
+2,L3,s03f17,2498,Car,TV3,TV5,2,E4,chinh,co,T,"Xe van cho hang kin Huolala (noc 1.93 m > 1.85 m), doi Car -> Truck theo DX-02",co
+2,L3,s03f16,2482,Car,TV3,TV4,3,E8,nhe,co,T,"K1 bo lot trang thai bi che khuat goc >= 50%, bat occluded=1",co
+2,L4,s03f20,8613,Car,TV4,TV1,2,E3,chinh,co,T,Siet kich thuoc <= 30 m theo DX-04 (+-5%): w:1.61->1.66,co
+2,L4,s03f20,8627,Car,TV4,TV1,2,E1,nang,co,PL,Xe phia sau lan trai nguoc dau: yaw=78.5 -> 258.5 deg (cam09 + R_HEADING_FLOW),co
+2,L4,s03f22,8654,Cyclist,TV4,TV1,2,E2,chinh,co,T,"Day hop lech mat duong +0.85 m (g=-2.28 m), ha ca hop ve |dz| <= 0.10 m",co
+2,L4,s03f22,8656,Pedestrian,TV4,TV1,2,E8,nhe,co,T,"Vat bi che khuat goc >= 50% boi xe phia truoc, bat occluded=1 theo [R-N11-01]",co
+2,L5,s03f29,4996,Cyclist,TV5,TV2,2,E6,chinh,co,T,"Hop ma bui cay dai phan cach (cam06 khong co xe dap), xoa theo DX-01",co
+2,L5,s03f29,4993,Car,TV5,TV1,3,E2,chinh,co,PL,"K1 bo lot day hop lech +0.35 m so voi nen duong (g=-2.06 m), ha ca hop",co
+2,L5,s03f27,,Bus,TV5,TV1,3,E5,chinh,co,PL,"Thieu xe buyt 12 m tai tram BRT o 34.4 m (30-50 m muc chinh, 437 diem LiDAR, thay ro cam01, cung xe #9502/#9503)",khong
