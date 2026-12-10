@@ -3,7 +3,7 @@
 - **Mã nhóm:** Nhom11
 - **Lớp:** K5-L2
 - **Số thành viên (N):** 5 (30 frame, chia thành 5 phần việc `L1`–`L5`, mỗi phần việc 6 frame)
-- **SEED (Coach cấp):** _(điền mã SEED từ Coach)_
+- **SEED (Coach cấp):** AC-_MUFc (Coach bảo chỉ cần lấy 30 frame khác nhau là được, còn mã này dựa vào day 14)
 - **SHA256 danh sách frame:** `713f11adaacf6f422f1ea0b606f10df13891434a6dd0cbb3bdd80f28bbace356`
 
 ## Thành viên và vai phụ trách cố định
