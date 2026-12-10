@@ -24,7 +24,7 @@
 | L2        | `s03f06 s03f07 s03f08 s03f09 s03f10 s03f11` | 36                   | TV2        | TV3         | TV4         |
 | L3        | `s03f12 s03f13 s03f14 s03f15 s03f16 s03f17` | 15                   | TV3        | TV4         | TV5         |
 | L4        | `s03f18 s03f19 s03f20 s03f21 s03f22 s03f23` | 23                   | TV4        | TV5         | TV1         |
-| L5        | `s03f24 s03f25 s03f26 s03f27 s03f28 s03f29` | _(điền sau T2)_      | TV5        | TV1         | TV2         |
+| L5        | `s03f24 s03f25 s03f26 s03f27 s03f28 s03f29` | _28_      | TV5        | TV1         | TV2         |
 
 ## Thay đổi lịch chuyền vòng 2 (`schedule_r2.csv`)
 
